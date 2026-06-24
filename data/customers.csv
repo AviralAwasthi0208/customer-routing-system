@@ -1,0 +1,12 @@
+
+Customer_ID,Customer_Name,Latitude,Longitude,Revenue,Priority_Tier,Visit_Frequency
+CUST001,ABC Enterprises,12.9716,77.5946,65000,H,Weekly
+CUST002,XYZ Corp,12.9352,77.6245,35000,M,Bi-Weekly
+CUST003,DEF Solutions,13.0358,77.5970,15000,L,Monthly
+CUST004,GHI Services,12.9634,77.5855,55000,H,Weekly
+CUST005,JKL Traders,12.9279,77.6113,28000,M,Bi-Weekly
+CUST006,MNO Industries,12.9914,77.5794,42000,M,Bi-Weekly
+CUST007,PQR Tech,12.9145,77.6388,12000,L,Monthly
+CUST008,STU Logistics,12.9880,77.6050,72000,H,Weekly
+CUST009,VWX Retail,13.0101,77.5560,22000,M,Bi-Weekly
+CUST010,YZA Distributors,12.9496,77.6460,18000,L,Monthly

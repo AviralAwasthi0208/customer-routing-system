@@ -1,0 +1,27 @@
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Cached and generated files
+distance_cache.json
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Output files
+routes_map.html
+optimized_routes.csv
